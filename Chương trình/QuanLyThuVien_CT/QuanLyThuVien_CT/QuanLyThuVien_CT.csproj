@@ -1,0 +1,509 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.SqlServer.Types.170.1000.7\build\net472\Microsoft.SqlServer.Types.props" Condition="Exists('..\packages\Microsoft.SqlServer.Types.170.1000.7\build\net472\Microsoft.SqlServer.Types.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{89FF4871-0666-4157-810A-115FEDC3D8A1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>QuanLyThuVien_CT</RootNamespace>
+    <AssemblyName>QuanLyThuVien_CT</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Server, Version=1.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Server.1.0.0\lib\net46\Microsoft.SqlServer.Server.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.170.1000.7\lib\net472\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.10.0.0\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="dsPhat.cs">
+      <DependentUpon>dsPhat.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsPhat.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPhat.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dts_sachmuon.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dts_sachmuon.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBCTK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBCTK.Designer.cs">
+      <DependentUpon>FrmBCTK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBC_DGChuaNopPhat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBC_DGChuaNopPhat.Designer.cs">
+      <DependentUpon>FrmBC_DGChuaNopPhat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmBC_SachDangMuon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmBC_SachDangMuon.Designer.cs">
+      <DependentUpon>FrmBC_SachDangMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChonPhieu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChonPhieu.Designer.cs">
+      <DependentUpon>FrmChonPhieu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDashboard.Designer.cs">
+      <DependentUpon>FrmDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmNhatKyHoatDong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmNhatKyHoatDong.Designer.cs">
+      <DependentUpon>FrmNhatKyHoatDong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPhanQuyen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPhanQuyen.Designer.cs">
+      <DependentUpon>FrmPhanQuyen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPhieuMuon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPhieuMuon.Designer.cs">
+      <DependentUpon>FrmPhieuMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPhieuPhat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPhieuPhat.Designer.cs">
+      <DependentUpon>FrmPhieuPhat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQLKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQLKho.Designer.cs">
+      <DependentUpon>FrmQLKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQuenMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQuenMatKhau.Designer.cs">
+      <DependentUpon>FrmQuenMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSaoLuu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSaoLuu.Designer.cs">
+      <DependentUpon>FrmSaoLuu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThemDS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThemDS.Designer.cs">
+      <DependentUpon>FrmThemDS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomeForm.Designer.cs">
+      <DependentUpon>HomeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KetNoi.cs" />
+    <Compile Include="Logger.cs" />
+    <Compile Include="LoginFrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginFrm.Designer.cs">
+      <DependentUpon>LoginFrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDocGia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDocGia.Designer.cs">
+      <DependentUpon>FrmDocGia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmSach.Designer.cs">
+      <DependentUpon>FrmSach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmThuThu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmThuThu.Designer.cs">
+      <DependentUpon>FrmThuThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include=".cs" />
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="QLTV_PTTKDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLTV_PTTKDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QLTV_PTTKDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLTV_PTTKDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QLTV_PTTKDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QLTV_PTTKDataSet2.xsd</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="FrmBCTK.resx">
+      <DependentUpon>FrmBCTK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBC_DGChuaNopPhat.resx">
+      <DependentUpon>FrmBC_DGChuaNopPhat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmBC_SachDangMuon.resx">
+      <DependentUpon>FrmBC_SachDangMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChonPhieu.resx">
+      <DependentUpon>FrmChonPhieu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDashboard.resx">
+      <DependentUpon>FrmDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDocGia.resx">
+      <DependentUpon>FrmDocGia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmNhatKyHoatDong.resx">
+      <DependentUpon>FrmNhatKyHoatDong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPhanQuyen.resx">
+      <DependentUpon>FrmPhanQuyen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPhieuMuon.resx">
+      <DependentUpon>FrmPhieuMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPhieuPhat.resx">
+      <DependentUpon>FrmPhieuPhat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQLKho.resx">
+      <DependentUpon>FrmQLKho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSach.resx">
+      <DependentUpon>FrmSach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmSaoLuu.resx">
+      <DependentUpon>FrmSaoLuu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThemDS.resx">
+      <DependentUpon>FrmThemDS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmThuThu.resx">
+      <DependentUpon>FrmThuThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomeForm.resx">
+      <DependentUpon>HomeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginFrm.resx">
+      <DependentUpon>LoginFrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptMuonSach.rdlc" />
+    <EmbeddedResource Include="rptNhapKho.rdlc" />
+    <EmbeddedResource Include="rptTienPhat.rdlc" />
+    <None Include="bin\Debug\QuanLyThuVien_CT.exe.config" />
+    <None Include="dsPhat.xsc">
+      <DependentUpon>dsPhat.xsd</DependentUpon>
+    </None>
+    <None Include="dsPhat.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPhat.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dsPhat.xss">
+      <DependentUpon>dsPhat.xsd</DependentUpon>
+    </None>
+    <None Include="dts_sachmuon.xsc">
+      <DependentUpon>dts_sachmuon.xsd</DependentUpon>
+    </None>
+    <None Include="dts_sachmuon.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dts_sachmuon.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="dts_sachmuon.xss">
+      <DependentUpon>dts_sachmuon.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="QLTV_PTTKDataSet.xsc">
+      <DependentUpon>QLTV_PTTKDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="QLTV_PTTKDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLTV_PTTKDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLTV_PTTKDataSet.xss">
+      <DependentUpon>QLTV_PTTKDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="QLTV_PTTKDataSet1.xsc">
+      <DependentUpon>QLTV_PTTKDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QLTV_PTTKDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLTV_PTTKDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLTV_PTTKDataSet1.xss">
+      <DependentUpon>QLTV_PTTKDataSet1.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="QLTV_PTTKDataSet2.xsc">
+      <DependentUpon>QLTV_PTTKDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QLTV_PTTKDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QLTV_PTTKDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QLTV_PTTKDataSet2.xss">
+      <DependentUpon>QLTV_PTTKDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\th.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thuvien1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UFM-Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-profile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\padlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\padlock %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thuvien2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hinhlogin.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\book %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\borrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\borrow2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\librarian.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\librarian1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading %281%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\librarian2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\librarian %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\librarian3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\librarian4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reading %281%292.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\report %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reload1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reload2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\visible.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\visible1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\invisible.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LogoSliver_UFM2025.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\update.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\seo-report.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\storage-stacks.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\storage-stacks %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\storage-stacks %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\QuanLyThuVien_CT.exe" />
+    <Content Include="bin\Debug\QuanLyThuVien_CT.pdb" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Release\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.SqlServer.Types.170.1000.7\build\net472\Microsoft.SqlServer.Types.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.SqlServer.Types.170.1000.7\build\net472\Microsoft.SqlServer.Types.props'))" />
+  </Target>
+</Project>

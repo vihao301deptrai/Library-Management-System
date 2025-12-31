@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="QLTV_PTTKDataSet1" targetNamespace="http://tempuri.org/QLTV_PTTKDataSet1.xsd" xmlns:mstns="http://tempuri.org/QLTV_PTTKDataSet1.xsd" xmlns="http://tempuri.org/QLTV_PTTKDataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="QLTV_PTTKConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="QLTV_PTTKConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.QuanLyThuVien_CT.Properties.Settings.GlobalReference.Default.QLTV_PTTKConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="SACHMUONNHIEUNHATTableAdapter" GeneratorDataComponentClassName="SACHMUONNHIEUNHATTableAdapter" Name="SACHMUONNHIEUNHAT" UserDataComponentName="SACHMUONNHIEUNHATTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="QLTV_PTTKConnectionString (Settings)" DbObjectName="QLTV_PTTK.dbo.SACHMUONNHIEUNHAT" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT MADS, TENDS, TenCN, SoLanMuon, SoLanMuon_3ThangGanNhat FROM dbo.SACHMUONNHIEUNHAT</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="MADS" DataSetColumn="MADS" />
+              <Mapping SourceColumn="TENDS" DataSetColumn="TENDS" />
+              <Mapping SourceColumn="TenCN" DataSetColumn="TenCN" />
+              <Mapping SourceColumn="SoLanMuon" DataSetColumn="SoLanMuon" />
+              <Mapping SourceColumn="SoLanMuon_3ThangGanNhat" DataSetColumn="SoLanMuon_3ThangGanNhat" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="QLTV_PTTKDataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="QLTV_PTTKDataSet1" msprop:Generator_DataSetName="QLTV_PTTKDataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SACHMUONNHIEUNHAT" msprop:Generator_RowEvHandlerName="SACHMUONNHIEUNHATRowChangeEventHandler" msprop:Generator_RowDeletedName="SACHMUONNHIEUNHATRowDeleted" msprop:Generator_RowDeletingName="SACHMUONNHIEUNHATRowDeleting" msprop:Generator_RowEvArgName="SACHMUONNHIEUNHATRowChangeEvent" msprop:Generator_TablePropName="SACHMUONNHIEUNHAT" msprop:Generator_RowChangedName="SACHMUONNHIEUNHATRowChanged" msprop:Generator_RowChangingName="SACHMUONNHIEUNHATRowChanging" msprop:Generator_TableClassName="SACHMUONNHIEUNHATDataTable" msprop:Generator_RowClassName="SACHMUONNHIEUNHATRow" msprop:Generator_TableVarName="tableSACHMUONNHIEUNHAT" msprop:Generator_UserTableName="SACHMUONNHIEUNHAT">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MADS" msprop:Generator_ColumnPropNameInRow="MADS" msprop:Generator_ColumnPropNameInTable="MADSColumn" msprop:Generator_ColumnVarNameInTable="columnMADS" msprop:Generator_UserColumnName="MADS">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TENDS" msprop:Generator_ColumnPropNameInRow="TENDS" msprop:Generator_ColumnPropNameInTable="TENDSColumn" msprop:Generator_ColumnVarNameInTable="columnTENDS" msprop:Generator_UserColumnName="TENDS">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TenCN" msprop:Generator_ColumnPropNameInRow="TenCN" msprop:Generator_ColumnPropNameInTable="TenCNColumn" msprop:Generator_ColumnVarNameInTable="columnTenCN" msprop:Generator_UserColumnName="TenCN">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SoLanMuon" msprop:Generator_ColumnPropNameInRow="SoLanMuon" msprop:Generator_ColumnPropNameInTable="SoLanMuonColumn" msprop:Generator_ColumnVarNameInTable="columnSoLanMuon" msprop:Generator_UserColumnName="SoLanMuon" type="xs:int" minOccurs="0" />
+              <xs:element name="SoLanMuon_3ThangGanNhat" msprop:Generator_ColumnPropNameInRow="SoLanMuon_3ThangGanNhat" msprop:Generator_ColumnPropNameInTable="SoLanMuon_3ThangGanNhatColumn" msprop:Generator_ColumnVarNameInTable="columnSoLanMuon_3ThangGanNhat" msprop:Generator_UserColumnName="SoLanMuon_3ThangGanNhat" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:SACHMUONNHIEUNHAT" />
+      <xs:field xpath="mstns:MADS" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

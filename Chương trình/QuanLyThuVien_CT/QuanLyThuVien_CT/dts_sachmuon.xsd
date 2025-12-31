@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dts_sachmuon" targetNamespace="http://tempuri.org/dts_sachmuon.xsd" xmlns:mstns="http://tempuri.org/dts_sachmuon.xsd" xmlns="http://tempuri.org/dts_sachmuon.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="QLTV_PTTKConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="QLTV_PTTKConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.QuanLyThuVien_CT.Properties.Settings.GlobalReference.Default.QLTV_PTTKConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="VW_SACHDANGMUONTableAdapter" GeneratorDataComponentClassName="VW_SACHDANGMUONTableAdapter" Name="VW_SACHDANGMUON" UserDataComponentName="VW_SACHDANGMUONTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="QLTV_PTTKConnectionString (Settings)" DbObjectName="QLTV_PTTK.dbo.VW_SACHDANGMUON" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT [Tên sách], [Chuyên ngành], [Mã bản sao], [Ngày nhập], [Tình trạng], [Ngày mượn] FROM dbo.VW_SACHDANGMUON</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Tên sách" DataSetColumn="Tên sách" />
+              <Mapping SourceColumn="Chuyên ngành" DataSetColumn="Chuyên ngành" />
+              <Mapping SourceColumn="Mã bản sao" DataSetColumn="Mã bản sao" />
+              <Mapping SourceColumn="Ngày nhập" DataSetColumn="Ngày nhập" />
+              <Mapping SourceColumn="Tình trạng" DataSetColumn="Tình trạng" />
+              <Mapping SourceColumn="Ngày mượn" DataSetColumn="Ngày mượn" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dts_sachmuon" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="dts_sachmuon" msprop:Generator_DataSetName="dts_sachmuon">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="VW_SACHDANGMUON" msprop:Generator_RowEvHandlerName="VW_SACHDANGMUONRowChangeEventHandler" msprop:Generator_RowDeletedName="VW_SACHDANGMUONRowDeleted" msprop:Generator_RowDeletingName="VW_SACHDANGMUONRowDeleting" msprop:Generator_RowEvArgName="VW_SACHDANGMUONRowChangeEvent" msprop:Generator_TablePropName="VW_SACHDANGMUON" msprop:Generator_RowChangedName="VW_SACHDANGMUONRowChanged" msprop:Generator_RowChangingName="VW_SACHDANGMUONRowChanging" msprop:Generator_TableClassName="VW_SACHDANGMUONDataTable" msprop:Generator_RowClassName="VW_SACHDANGMUONRow" msprop:Generator_TableVarName="tableVW_SACHDANGMUON" msprop:Generator_UserTableName="VW_SACHDANGMUON">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Tên_x0020_sách" msprop:Generator_ColumnPropNameInRow="Tên_sách" msprop:Generator_ColumnPropNameInTable="Tên_sáchColumn" msprop:Generator_ColumnVarNameInTable="columnTên_sách" msprop:Generator_UserColumnName="Tên sách">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Chuyên_x0020_ngành" msprop:Generator_ColumnPropNameInRow="Chuyên_ngành" msprop:Generator_ColumnPropNameInTable="Chuyên_ngànhColumn" msprop:Generator_ColumnVarNameInTable="columnChuyên_ngành" msprop:Generator_UserColumnName="Chuyên ngành">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mã_x0020_bản_x0020_sao" msprop:Generator_ColumnPropNameInRow="Mã_bản_sao" msprop:Generator_ColumnPropNameInTable="Mã_bản_saoColumn" msprop:Generator_ColumnVarNameInTable="columnMã_bản_sao" msprop:Generator_UserColumnName="Mã bản sao">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ngày_x0020_nhập" msprop:Generator_ColumnPropNameInRow="Ngày_nhập" msprop:Generator_ColumnPropNameInTable="Ngày_nhậpColumn" msprop:Generator_ColumnVarNameInTable="columnNgày_nhập" msprop:Generator_UserColumnName="Ngày nhập" type="xs:dateTime" />
+              <xs:element name="Tình_x0020_trạng" msprop:Generator_ColumnPropNameInRow="Tình_trạng" msprop:Generator_ColumnPropNameInTable="Tình_trạngColumn" msprop:Generator_ColumnVarNameInTable="columnTình_trạng" msprop:Generator_UserColumnName="Tình trạng" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ngày_x0020_mượn" msprop:Generator_ColumnPropNameInRow="Ngày_mượn" msprop:Generator_ColumnPropNameInTable="Ngày_mượnColumn" msprop:Generator_ColumnVarNameInTable="columnNgày_mượn" msprop:Generator_UserColumnName="Ngày mượn" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:VW_SACHDANGMUON" />
+      <xs:field xpath="mstns:Mã_x0020_bản_x0020_sao" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

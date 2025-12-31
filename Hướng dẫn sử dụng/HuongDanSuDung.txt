@@ -1,0 +1,20 @@
+HỆ THỐNG QUẢN LÝ THƯ VIỆN TRƯỜNG ĐẠI HỌC TÀI CHÍNH - MARKETINNG
+Sinh viên: Lâm Vĩ Hào
+Mã sinh viên: 2221004171
+
+- Hướng dẫn sử dụng
+
+1. Restore lại file backup trong folder "Cơ sở dữ liệu"
+
+2. Vào class KetNoi đổi khai báo Data Source:  @"Data Source=.\SQLEXPRESS;Initial Catalog=Library_GT;Integrated Security=True;Encrypt=False;Connection Timeout=60 theo Server trên máy người dung
+
+- Hướng dẫn đăng nhâp
+
+Nhân viên đăng nhâp
+- Username: nv001	
+- Password: 1234567
+- Chức vụ: Nhân viên
+Quản lý đăng nhập
+- Username: ql057
+- Password: 123456
+- Chức vụ: Quản lý
